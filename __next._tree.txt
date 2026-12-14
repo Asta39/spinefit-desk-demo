@@ -1,3 +1,3 @@
-:HL["/spinefit-desk-demo/_next/static/chunks/05zvj0lo9_7of.css","style"]
+:HL["/spinefit-desk-demo/_next/static/chunks/0qysl9do45em7.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"tvSFVcA_KFe8X0MatFurD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"8zWorhz1RMVNZ6B9ahyIB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
